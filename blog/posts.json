@@ -1,22 +1,31 @@
 [
- {
-  "slug": "daily-habits-of-successful-people-7-keys-to-a-better-life",
-  "title": "Daily Habits of Successful People: 7 Keys to a Better Life",
-  "date": "2026-11-28",
-  "excerpt": "Successful people aren't born that way; they cultivate specific daily habits that drive their achievements and well-being.",
-  "keyword": "daily habits of successful people",
-  "image": "/blog/img/daily-habits-of-successful-people-7-keys-to-a-better-life-1.jpg",
-  "category": "DAILY ROUTINES & HABITS",
-  "pinned": true,
-  "gallery": true
- },
- {
-  "slug": "daily-habits-improve-life",
-  "title": "Daily Habits to Improve Life: 7 Simple Shifts",
-  "date": "2026-11-28",
-  "excerpt": "Small, consistent daily habits are the most powerful tools for improving your life across all dimensions, from health to relationships.",
-  "keyword": "daily habits to improve life",
-  "image": "/blog/img/daily-habits-improve-life-1.jpg",
-  "category": "DAILY ROUTINES & HABITS"
- }
+  {
+    "slug": "what-is-calculator-in-spanish",
+    "title": "What Is Calculator In Spanish: Essential Terms & Apps",
+    "date": "2026-12-17",
+    "excerpt": "Learn the exact Spanish translation for calculator, explore related digital utility apps, and master everyday math vocabulary.",
+    "keyword": "what is calculator in spanish",
+    "image": "/blog/img/what-is-calculator-in-spanish-1.jpg",
+    "category": "DAILY ROUTINES & HABITS",
+    "pinned": true
+  },
+  {
+    "slug": "daily-habits-of-successful-people-7-keys-to-a-better-life",
+    "title": "Daily Habits of Successful People: 7 Keys to a Better Life",
+    "date": "2026-11-28",
+    "excerpt": "Successful people aren't born that way; they cultivate specific daily habits that drive their achievements and well-being.",
+    "keyword": "daily habits of successful people",
+    "image": "/blog/img/daily-habits-of-successful-people-7-keys-to-a-better-life-1.jpg",
+    "category": "DAILY ROUTINES & HABITS",
+    "gallery": true
+  },
+  {
+    "slug": "daily-habits-improve-life",
+    "title": "Daily Habits to Improve Life: 7 Simple Shifts",
+    "date": "2026-11-28",
+    "excerpt": "Small, consistent daily habits are the most powerful tools for improving your life across all dimensions, from health to relationships.",
+    "keyword": "daily habits to improve life",
+    "image": "/blog/img/daily-habits-improve-life-1.jpg",
+    "category": "DAILY ROUTINES & HABITS"
+  }
 ]
