@@ -265,3 +265,102 @@ body[data-dv-theme="rose"] #dv28-motion-bg{background:linear-gradient(150deg,#ff
 /* Animate cards lightly, while respecting reduced motion */
 .dv-article-card,.dv-tool-card,.dv-product-card,.dv28-latest-card{transform-style:preserve-3d}.dv-article-card:hover,.dv-tool-card:hover,.dv-product-card:hover{transform:perspective(900px) translateY(-5px) rotateX(1deg)!important}
 @media(prefers-reduced-motion:reduce){#dv28-motion-bg:before,#dv28-motion-bg:after,.dv28-motion-layer:before,.dv28-motion-layer:after,.dv28-orb,.dv28-scan,.dv28-particles,.dv28-body .pulse,.dv28-body .brain,.dv-theme-choice span:after{animation:none!important}.dv28-motion #dv28-motion-bg{opacity:.32!important}}
+
+/* ===== Daily Vitality Phase 5: header fix sitewide + premium motion + cards ===== */
+.dv-topbar{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);box-shadow:0 2px 18px rgba(4,38,46,.08)}
+.dv-header-row{display:flex!important;flex-wrap:wrap;align-items:center;gap:8px 20px;max-width:1280px;margin:0 auto;padding:10px 18px 6px;box-sizing:border-box}
+.dv-brand{display:flex!important;align-items:center;gap:11px;flex:0 0 auto;text-decoration:none;min-width:0}
+.dv-brand img{width:48px;height:48px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.dv-brand-words{display:flex;flex-direction:column;line-height:1.15;white-space:nowrap}
+.dv-brand-words b{font-size:1.28rem;color:#063b2e}
+.dv-brand-words small{font-size:.72rem;color:#5b7268;letter-spacing:.02em}
+.dv-header-actions{display:flex!important;align-items:center;gap:10px;margin-left:auto;flex:0 1 auto;min-width:0}
+.dv-search{display:flex;align-items:center}
+.dv-search input{width:180px;max-width:38vw;padding:9px 12px;border:1px solid #cfe3dc;border-radius:999px 0 0 999px;outline:none}
+.dv-search button{padding:9px 14px;border:1px solid #cfe3dc;border-left:0;border-radius:0 999px 999px 0;background:#e8f6f3;cursor:pointer}
+.dv-weather{white-space:nowrap;padding:9px 14px;border:1px solid #cfe3dc;border-radius:999px;background:#fff;cursor:pointer}
+.dv-signin{white-space:nowrap;padding:10px 18px;border-radius:999px;background:linear-gradient(120deg,#00897b,#0077b6);color:#fff!important;text-decoration:none;font-weight:700;transition:transform .2s ease,box-shadow .2s ease}
+.dv-signin:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,119,182,.30)}
+.dv-menu-btn{display:none;padding:9px 13px;border:1px solid #cfe3dc;border-radius:12px;background:#fff;cursor:pointer;font-size:1.05rem}
+.dv-nav.desktop-nav{order:3;flex:1 1 100%;display:flex!important;flex-wrap:wrap;justify-content:center;gap:2px 20px;padding:6px 0 8px;border-top:1px solid #e6f0ec}
+.dv-nav.desktop-nav a{text-decoration:none;color:#17323a;font-weight:600;padding:5px 2px;position:relative;white-space:nowrap}
+.dv-nav.desktop-nav a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:linear-gradient(90deg,#00897b,#f4a259);transition:width .25s ease}
+.dv-nav.desktop-nav a:hover::after{width:100%}
+@media(max-width:1080px){.dv-weather{display:none}}
+@media(max-width:860px){.dv-nav.desktop-nav{display:none!important}.dv-menu-btn{display:block}.dv-search input{width:120px}}
+@media(max-width:600px){.dv-search{display:none}.dv-brand-words small{display:none}.dv-brand-words b{font-size:1.1rem}}
+/* Card images: always visible, clean cover fit */
+.dv-tool-card>img,.dv-article-card .dv-card-img img,.blog-card-article>img,.dv-topic-card img{width:100%!important;object-fit:cover!important;object-position:center!important;display:block}
+.dv-tool-card>img{height:150px!important;flex:0 0 auto}
+.dv-article-card .dv-card-img{aspect-ratio:1200/675;overflow:hidden}
+.dv-article-card .dv-card-img img{height:100%!important;transition:transform .5s ease}
+.dv-article-card:hover .dv-card-img img,.dv-tool-card:hover>img,.blog-card-article:hover>img{transform:scale(1.05)}
+.blog-card-article>img{height:190px!important;transition:transform .5s ease}
+.dv-topic-card img{height:150px!important}
+/* Scroll slide-in (JS adds .dv-anim to html + .dv-in per card; no-JS stays visible) */
+html.dv-anim .dv-article-card,html.dv-anim .dv-tool-card,html.dv-anim .dv-product-card,html.dv-anim .dv-topic-card{opacity:0;transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1),box-shadow .3s ease}
+html.dv-anim .dv-slide-l{transform:translateX(-46px)}
+html.dv-anim .dv-slide-r{transform:translateX(46px)}
+html.dv-anim .dv-in{opacity:1!important;transform:none!important}
+/* Hero typing caret + animated gradient word */
+#hookLine{background:linear-gradient(90deg,#00897b,#0077b6,#c0395a,#f4a259,#00897b);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:dv5grad 7s linear infinite}
+@keyframes dv5grad{to{background-position:220% 0}}
+.dv5-caret{display:inline-block;width:3px;height:.95em;margin-left:3px;vertical-align:-.12em;background:#00897b;animation:dv5blink 1s steps(1) infinite}
+@keyframes dv5blink{50%{opacity:0}}
+/* Premium animated section backdrop */
+.dv5-glow{position:relative;overflow:hidden;background:linear-gradient(135deg,#04262e,#063b2e 45%,#0b3d5c);border-radius:32px;color:#eaf6f2}
+.dv5-glow::before{content:"";position:absolute;inset:-40%;background:radial-gradient(circle at 22% 30%,rgba(0,201,167,.35),transparent 42%),radial-gradient(circle at 80% 70%,rgba(244,162,89,.30),transparent 45%),radial-gradient(circle at 65% 15%,rgba(0,119,182,.35),transparent 40%);animation:dv5drift 14s ease-in-out infinite alternate;pointer-events:none}
+@keyframes dv5drift{from{transform:translate(-2%,-1%) scale(1)}to{transform:translate(2%,2%) scale(1.08)}}
+.dv5-inner{position:relative;z-index:1;padding:34px clamp(18px,4vw,44px)}
+.dv5-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin-top:22px}
+.dv5-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:24px;padding:22px;backdrop-filter:blur(6px);transition:transform .3s ease,box-shadow .3s ease}
+.dv5-card:hover{transform:translateY(-5px);box-shadow:0 22px 44px rgba(0,0,0,.35)}
+.dv5-card h3{margin:.4em 0 .3em;color:#fff}
+.dv5-card p{color:#cfe6de;line-height:1.55}
+.dv5-card a{color:#ffd9a8;font-weight:700;text-decoration:none}
+/* Animated brain / body stages */
+.dv5-stage{height:230px;border-radius:18px;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 42%,rgba(0,201,167,.28),rgba(4,38,46,.2) 62%),linear-gradient(160deg,#07332f,#0b3d5c)}
+.dv5-stage.body{background:radial-gradient(circle at 50% 30%,rgba(244,162,89,.30),rgba(4,38,46,.2) 62%),linear-gradient(160deg,#3d1d4e,#7a2e4d 55%,#0b3d5c)}
+.dv5-stage svg{position:absolute;inset:0;width:100%;height:100%}
+.dv5-pulse{fill:none;stroke:#5ff2cf;stroke-width:2.4;stroke-linecap:round;stroke-dasharray:7 11;animation:dv5dash 2.6s linear infinite;filter:drop-shadow(0 0 6px rgba(95,242,207,.9))}
+.dv5-pulse.warm{stroke:#ffc46b;filter:drop-shadow(0 0 6px rgba(255,196,107,.9))}
+.dv5-pulse.pink{stroke:#ff8fb2;filter:drop-shadow(0 0 6px rgba(255,143,178,.9))}
+@keyframes dv5dash{to{stroke-dashoffset:-180}}
+.dv5-node{fill:#a7fff0;animation:dv5node 2.2s ease-in-out infinite}
+.dv5-node.warm{fill:#ffe1ae}
+@keyframes dv5node{0%,100%{opacity:.45;r:3.4}50%{opacity:1;r:5.2}}
+.dv5-breathe{transform-origin:50% 46%;animation:dv5breathe 5.5s ease-in-out infinite}
+@keyframes dv5breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.045)}}
+/* Habit checklist widget */
+.dv5-habits{display:grid;gap:10px;margin-top:14px}
+.dv5-habit{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:14px;padding:12px 14px;cursor:pointer;color:#eaf6f2;font-weight:600}
+.dv5-habit input{width:20px;height:20px;accent-color:#00c9a7;cursor:pointer}
+.dv5-habit.done span{text-decoration:line-through;opacity:.65}
+.dv5-progress{height:12px;border-radius:999px;background:rgba(255,255,255,.14);overflow:hidden;margin-top:16px}
+.dv5-progress i{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,#00c9a7,#f4a259);transition:width .5s ease}
+.dv5-score{margin-top:8px;font-weight:700;color:#ffd9a8}
+/* Categories / books / store premium */
+.dv5-cat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.dv5-cat{background:#fff;border:1px solid #e3eeec;border-radius:22px;overflow:hidden;text-decoration:none;color:#17323a;transition:transform .3s ease,box-shadow .3s ease}
+.dv5-cat:hover{transform:translateY(-5px);box-shadow:0 20px 40px rgba(4,38,46,.16)}
+.dv5-cat img{width:100%;height:160px;object-fit:cover;display:block}
+.dv5-cat div{padding:16px 18px 20px}
+.dv5-cat h3{margin:.1em 0 .35em}
+.dv5-cat p{color:#5b7268;line-height:1.5;margin:0}
+.dv5-book-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.dv5-book{background:#fff;border:1px solid #e3eeec;border-radius:24px;overflow:hidden;transition:transform .3s ease,box-shadow .3s ease}
+.dv5-book:hover{transform:translateY(-6px);box-shadow:0 26px 50px rgba(4,38,46,.20)}
+.dv5-book img{width:100%;aspect-ratio:2/3;object-fit:cover;display:block}
+.dv5-book div{padding:18px 20px 22px}
+.dv5-price{display:inline-block;background:linear-gradient(120deg,#00897b,#0077b6);color:#fff;font-weight:800;border-radius:999px;padding:5px 14px}
+.dv5-btn{display:inline-block;margin-top:12px;background:linear-gradient(120deg,#00897b,#0077b6);color:#fff!important;text-decoration:none;font-weight:700;border-radius:999px;padding:11px 22px;transition:transform .2s ease,box-shadow .2s ease}
+.dv5-btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,119,182,.32)}
+.dv5-store-banner{margin:26px 0;padding:22px;border-radius:22px;background:linear-gradient(120deg,#e8f6f3,#fdf3e7);border:1px solid #dcebe5}
+.dv5-store-banner a{font-weight:800;color:#0077b6}
+/* Footer brand polish */
+.dv-footer-brand .dv-brand img,.dv-brand-footer img{width:52px;height:52px;border-radius:50%;object-fit:cover}
+@media(prefers-reduced-motion:reduce){
+.dv5-glow::before,.dv5-pulse,.dv5-node,.dv5-breathe,#hookLine,.dv5-caret{animation:none!important}
+html.dv-anim .dv-article-card,html.dv-anim .dv-tool-card,html.dv-anim .dv-product-card,html.dv-anim .dv-topic-card{opacity:1;transform:none;transition:none}
+.dv-article-card .dv-card-img img,.blog-card-article>img,.dv5-card,.dv5-cat,.dv5-book{transition:none}
+}
