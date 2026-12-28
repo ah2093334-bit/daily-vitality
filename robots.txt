@@ -1,5 +1,29 @@
 User-agent: *
 Allow: /
 
+# Internal working files (not site content)
+Disallow: /*.bat$
+Disallow: /*.py$
+Disallow: /*.zip$
+Disallow: /*.csv$
+Disallow: /README*
+Disallow: /UPLOAD*
+Disallow: /VERSION*
+Disallow: /*-REPORT.json$
+Disallow: /*-QA.txt$
+Disallow: /MASTER-PLAN-URDU.md$
+Disallow: /COMPETITOR-ANALYSIS-URDU.txt$
+Disallow: /CONTENT-RESEARCH-V29.txt$
+Disallow: /ACCOUNT-SETUP-URDU.txt$
+Disallow: /CONTACT-RESTORE-README.txt$
+Disallow: /DEPLOY-INSTRUCTIONS-URDU.md$
+Disallow: /DUPLICATE-ARTICLES-TO-DELETE.txt$
+Disallow: /NEW-ARTICLES-LIST.txt$
+Disallow: /NEW-POPULAR-TOOLS-README.txt$
+Disallow: /PHASE2-UPLOAD-AUTOMATION-SPEC.md$
+Disallow: /UPDATE-MANIFEST-*.json$
+Disallow: /image-sitemap.xml$
+Disallow: /image-sitemap-v25.xml$
+
 Sitemap: https://dailyvitality.xyz/sitemap.xml
 Sitemap: https://dailyvitality.xyz/image-sitemap-v29.xml
