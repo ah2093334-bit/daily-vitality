@@ -528,33 +528,7 @@
     </div>
   </section>
 
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      "name": "Snack Smart Selector: Nutrient-Dense Options",
-      "applicationCategory": "HealthAndFitness",
-      "operatingSystem": "Web",
-      "url": "https://dailyvitality.com/tools.html#snack-smart-selector",
-      "description": "Helps users find quick, healthy snack ideas based on desired benefits like energy, satiety, or gut health, providing nutrient-dense options.",
-      "featureList": [
-        "Select snack benefit",
-        "Receive 3-5 snack ideas",
-        "Key nutrient highlights",
-        "Copy and Print results"
-      ],
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "120"
-      }
-    }
-  </script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Snack Smart Selector: Nutrient-Dense Options","applicationCategory":"HealthAndFitness","operatingSystem":"Web","url":"https://dailyvitality.com/tools.html#snack-smart-selector","description":"Helps users find quick, healthy snack ideas based on desired benefits like energy, satiety, or gut health, providing nutrient-dense options.","featureList":["Select snack benefit","Receive 3-5 snack ideas","Key nutrient highlights","Copy and Print results"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 
   <script type="application/ld+json">
     {
@@ -756,7 +730,7 @@
         .educational-note { font-size: 0.85rem; color: #666; margin-top: 2rem; padding: 1rem; border-left: 4px solid var(--secondary, #18a9e8); background-color: #eef7fc; border-radius: 0.5rem; }
       `);
       printWindow.document.write('</style>');
-      printWindow.document.write(`<h1>Daily Vitality: Snack Smart Selector Results</h1>`);
+      printWindow.document.write(`<h2>Daily Vitality: Snack Smart Selector Results</h2>`);
       printWindow.document.write(`<h2>Snack Ideas for ${selectedBenefitDisplay.textContent}</h2>`);
       printWindow.document.write(`<p>${resultExplanation.textContent}</p>`);
       printWindow.document.write(`<ul class="snack-list">${snackList.innerHTML}</ul>`);

@@ -485,28 +485,7 @@
     <a href="/tools.html">View All Tools</a>
   </div>
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Meal Prep Ingredient Swapper",
-    "applicationCategory": "HealthAndFitness",
-    "operatingSystem": "Web",
-    "url": "https://dailyvitality.com/tools/meal-prep-ingredient-swapper",
-    "description": "Find healthier, nutritionally similar alternatives for common meal ingredients with brief benefits. Educational only, not medical advice.",
-    "softwareRequirements": "Web browser",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD"
-    },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.8",
-      "ratingCount": "120"
-    }
-  }
-  </script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Meal Prep Ingredient Swapper","applicationCategory":"HealthAndFitness","operatingSystem":"Web","url":"https://dailyvitality.com/tools/meal-prep-ingredient-swapper","description":"Find healthier, nutritionally similar alternatives for common meal ingredients with brief benefits. Educational only, not medical advice.","softwareRequirements":"Web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -711,7 +690,7 @@
         .disclaimer { font-size: 0.85rem; color: #666; margin-top: 2rem; text-align: center; border-top: 1px solid #eee; padding-top: 1rem; }
       `);
       printWindow.document.write('</style>');
-      printWindow.document.write(`<h1>Meal Prep Ingredient Swaps for "${swappedIngredientSpan.textContent}"</h1>`);
+      printWindow.document.write(`<h2>Meal Prep Ingredient Swaps for "${swappedIngredientSpan.textContent}"</h2>`);
       printWindow.document.write('<p>Here are some excellent alternatives to boost your meal\'s nutritional value:</p>');
       printWindow.document.write(alternativesList.innerHTML);
       printWindow.document.write('<p class="disclaimer">Educational estimate only, not medical advice. Consult a healthcare professional for personalized dietary guidance.</p>');

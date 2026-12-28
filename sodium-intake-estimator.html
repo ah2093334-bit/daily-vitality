@@ -754,38 +754,7 @@
 
   <p class="educational-note"><strong>Educational estimate, not medical advice:</strong> This tool provides an estimated daily sodium intake for informational purposes only and should not be used as a substitute for professional medical advice, diagnosis, or treatment. Always consult with a qualified healthcare provider for any health concerns or before making any decisions related to your health or diet.</p>
 
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      "name": "Sodium Intake Estimator: Daily Salt Check",
-      "applicationCategory": "HealthAndFitness",
-      "operatingSystem": "Web",
-      "url": "https://dailyvitality.com/tools/sodium-intake-estimator",
-      "description": "Estimate your daily sodium intake from common foods to help manage blood pressure and overall health.",
-      "featureList": [
-        "Food item selection",
-        "Quantity input",
-        "Estimated total sodium",
-        "Progress visualization",
-        "Copy and Print results"
-      ],
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "120"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "Daily Vitality"
-      }
-    }
-  </script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Sodium Intake Estimator: Daily Salt Check","applicationCategory":"HealthAndFitness","operatingSystem":"Web","url":"https://dailyvitality.com/tools/sodium-intake-estimator","description":"Estimate your daily sodium intake from common foods to help manage blood pressure and overall health.","featureList":["Food item selection","Quantity input","Estimated total sodium","Progress visualization","Copy and Print results"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Daily Vitality"}}</script>
 
   <script type="application/ld+json">
     {
@@ -1019,7 +988,7 @@
           </style>
         
         
-          <h1>Daily Sodium Intake Report</h1>
+          <h2>Daily Sodium Intake Report</h2>
           <h2>Items Added:</h2>
           <ul>
             ${addedFoodItems.map(item => `<li><span>${item.name} x ${item.quantity}</span><span>${item.sodiumPerItem * item.quantity} mg</span></li>`).join('')}
