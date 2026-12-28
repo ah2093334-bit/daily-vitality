@@ -1,0 +1,34 @@
+/* Daily Vitality Phase 2 design layer: light, CSS-only, CWV-safe */
+:root{--dv2-teal:#00897b;--dv2-deep:#04262e;--dv2-sun:#f4a259;--dv2-berry:#c0395a;--dv2-ink:#17323a}
+.dv2-hero{margin:0 auto;max-width:1180px;padding:18px 16px 4px}
+.dv2-hero img{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:22px;
+ box-shadow:0 18px 44px rgba(4,38,46,.20);animation:dv2fade .7s ease both}
+@keyframes dv2fade{from{opacity:0;transform:translateY(10px) scale(.995)}to{opacity:1;transform:none}}
+.dv2-hero figcaption{color:var(--dv2-ink);opacity:.75;font-size:.92rem;padding:10px 4px 0}
+main a[class*="card"],.dv29-book-card,.dv2-product-card{transition:transform .25s ease,box-shadow .25s ease}
+main a[class*="card"]:hover,.dv29-book-card:hover,.dv2-product-card:hover{
+ transform:translateY(-4px);box-shadow:0 16px 36px rgba(4,38,46,.16)}
+.dv2-grad{background:linear-gradient(120deg,var(--dv2-teal),#0077b6 55%,var(--dv2-berry));
+ -webkit-background-clip:text;background-clip:text;color:transparent}
+.dv2-products{max-width:1180px;margin:0 auto;padding:34px 16px}
+.dv2-author{display:grid;grid-template-columns:1.1fr .9fr;gap:26px;align-items:center;
+ background:linear-gradient(135deg,#e8f6f3,#fdf3e7);border-radius:26px;padding:28px;margin-bottom:26px}
+.dv2-author img{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:18px;
+ box-shadow:0 14px 34px rgba(4,38,46,.18)}
+.dv2-author h2{margin:.2em 0;font-size:clamp(26px,4vw,40px);color:var(--dv2-deep)}
+.dv2-eyebrow{letter-spacing:.14em;font-weight:700;color:var(--dv2-teal);text-transform:uppercase;font-size:.8rem}
+.dv2-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.dv2-product-card{background:#fff;border:1px solid #e3eeec;border-radius:20px;overflow:hidden}
+.dv2-product-card img{width:100%;height:auto;aspect-ratio:1080/1350;object-fit:cover;display:block}
+.dv2-product-card .dv2-body{padding:16px 18px 20px}
+.dv2-badge{display:inline-block;background:var(--dv2-sun);color:#3a2405;font-weight:700;
+ border-radius:999px;padding:3px 12px;font-size:.78rem}
+.dv2-btn{display:inline-block;margin-top:10px;background:linear-gradient(120deg,var(--dv2-teal),#0077b6);
+ color:#fff!important;text-decoration:none;font-weight:700;border-radius:999px;padding:10px 20px;
+ transition:transform .2s ease,box-shadow .2s ease}
+.dv2-btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,119,182,.32)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--dv2-sun);outline-offset:2px}
+@media(max-width:760px){.dv2-author{grid-template-columns:1fr;padding:20px}}
+@media(prefers-reduced-motion:reduce){.dv2-hero img{animation:none}
+ main a[class*="card"],.dv29-book-card,.dv2-product-card,.dv2-btn{transition:none}
+ main a[class*="card"]:hover,.dv29-book-card:hover,.dv2-product-card:hover,.dv2-btn:hover{transform:none}}

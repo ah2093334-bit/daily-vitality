@@ -480,33 +480,7 @@
     }
   </style>
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Sweet Potato Nutrition Fact Finder",
-    "operatingSystem": "Any",
-    "applicationCategory": "HealthAndFitness",
-    "description": "Find key nutritional facts for sweet potatoes based on serving size, including calories, fiber, and vitamins.",
-    "url": "https://example.com/tools/sweet-potato-nutrition",
-    "featureList": [
-      "Select serving size",
-      "Displays calories, fiber, vitamins",
-      "Responsive design",
-      "Light/Dark mode support"
-    ],
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD"
-    },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.8",
-      "reviewCount": "120"
-    }
-  }
-  </script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Sweet Potato Nutrition Fact Finder","operatingSystem":"Any","applicationCategory":"HealthAndFitness","description":"Find key nutritional facts for sweet potatoes based on serving size, including calories, fiber, and vitamins.","url":"https://example.com/tools/sweet-potato-nutrition","featureList":["Select serving size","Displays calories, fiber, vitamins","Responsive design","Light/Dark mode support"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -838,7 +812,7 @@ Educational estimate, not medical advice.
           </style>
         
         
-          <h1>Sweet Potato Nutrition Facts</h1>
+          <h2>Sweet Potato Nutrition Facts</h2>
           <p><strong>Serving Size:</strong> ${servingSizes[servingSizeSelect.value].label}</p>
           <h2>Summary</h2>
           <p><strong>Calories:</strong> ${resultCalories.textContent.replace(' Calories', '')}</p>

@@ -566,39 +566,7 @@
   </div>
 
   <!-- JSON-LD for SEO -->
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      "name": "Habit Builder: Daily Micro-Action Planner",
-      "applicationCategory": "HealthAndFitness",
-      "operatingSystem": "Web",
-      "url": "https://dailyvitality.com/tools/habit-builder",
-      "description": "Build new habits with tiny, achievable steps. Get a personalized 7-day micro-action plan to start your wellness journey.",
-      "featureList": [
-        "Personalized 7-day micro-action plan",
-        "Customizable habit input",
-        "Effort-based step generation",
-        "Copy and print plan options",
-        "Responsive design",
-        "Light/Dark mode support"
-      ],
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "120"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "Daily Vitality"
-      }
-    }
-  </script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Habit Builder: Daily Micro-Action Planner","applicationCategory":"HealthAndFitness","operatingSystem":"Web","url":"https://dailyvitality.com/tools/habit-builder","description":"Build new habits with tiny, achievable steps. Get a personalized 7-day micro-action plan to start your wellness journey.","featureList":["Personalized 7-day micro-action plan","Customizable habit input","Effort-based step generation","Copy and print plan options","Responsive design","Light/Dark mode support"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Daily Vitality"}}</script>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -831,7 +799,7 @@
         .note { font-size: 0.9rem; color: var(--muted, #61716a); margin-top: 2rem; border-top: 1px dashed var(--line, #e5ebe7); padding-top: 1rem; }
       `);
       printWindow.document.write('</style>');
-      printWindow.document.write(`<h1>${resultHabitName.textContent}</h1>`);
+      printWindow.document.write(`<h2>${resultHabitName.textContent}</h2>`);
       printWindow.document.write('<p>Here\'s your personalized 7-day micro-action plan to kickstart your new habit. Remember, consistency over intensity!</p>');
       printWindow.document.write(planList.outerHTML);
       printWindow.document.write('<p class="note">Educational estimate, not medical advice: This plan provides general guidance for habit formation and is not a substitute for professional medical or psychological advice. Always consult with a qualified healthcare provider for any health concerns.</p>');

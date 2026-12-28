@@ -626,36 +626,7 @@
     </div>
   </div>
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Grocery Budget Optimizer: Healthy Eating Cost Checker",
-    "applicationCategory": "HealthAndFitness",
-    "operatingSystem": "Web",
-    "url": "https://example.com/tools/grocery-budget-optimizer",
-    "description": "Optimize your healthy eating budget. Estimate costs for nutritious food categories and get tips for saving money. Educational only, not medical advice.",
-    "featureList": [
-      "Weekly grocery budget input",
-      "Number of people input",
-      "Dietary preference selection (Standard, Vegetarian, Vegan, Pescatarian)",
-      "Estimated cost breakdown by healthy food categories",
-      "Tips for saving money on groceries",
-      "Copy and Print results functionality",
-      "Light and Dark mode support"
-    ],
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD"
-    },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.8",
-      "reviewCount": "120"
-    }
-  }
-  </script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Grocery Budget Optimizer: Healthy Eating Cost Checker","applicationCategory":"HealthAndFitness","operatingSystem":"Web","url":"https://example.com/tools/grocery-budget-optimizer","description":"Optimize your healthy eating budget. Estimate costs for nutritious food categories and get tips for saving money. Educational only, not medical advice.","featureList":["Weekly grocery budget input","Number of people input","Dietary preference selection (Standard, Vegetarian, Vegan, Pescatarian)","Estimated cost breakdown by healthy food categories","Tips for saving money on groceries","Copy and Print results functionality","Light and Dark mode support"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -904,7 +875,7 @@
         }
       `);
       printWindow.document.write('</style>');
-      printWindow.document.write('<h1>Grocery Budget Optimizer Results</h1>');
+      printWindow.document.write('<h2>Grocery Budget Optimizer Results</h2>');
       printWindow.document.write('<div class="result-section">');
       printWindow.document.write(`<h2>Summary</h2>`);
       printWindow.document.write(`<div class="total-estimate">${totalEstimateElem.textContent}</div>`);
