@@ -1,3 +1,5 @@
+/* Daily Vitality GA4 (G-V8ZVXS95ME) via consent loader */
+(()=>{if(window.__dvConsentLoading||document.querySelector('script[src*="dv-consent.js"]'))return;window.__dvConsentLoading=true;var s=document.createElement('script');s.src='/dv-consent.js';s.defer=true;document.head.appendChild(s);})();
 (()=>{'use strict';
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>Array.from(r.querySelectorAll(s));
 const pg=(location.pathname.split('/').pop()||'index.html').toLowerCase();
